@@ -35,7 +35,7 @@ jobs:
         env:
           BUILD_LANGUAGE: ${{ matrix.language }}
         run: node web/validate-pages.mjs "$BUILD_LANGUAGE"
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         id: website
         with:
           name: web-build-${{ matrix.language }}
@@ -59,7 +59,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload preview diagnostics on failure
         if: failure()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: build-preview-diagnostics-${{ matrix.language }}
           path: .cache/preview/
