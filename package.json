@@ -11,7 +11,7 @@
   "devDependencies": {
     "@tesseract.js-data/eng": "1.0.0",
     "mustache": "4.2.0",
-    "playwright": "1.65.0",
+    "playwright": "1.66.1",
     "tesseract.js": "7.0.0",
     "v86": "0.5.473"
   },
