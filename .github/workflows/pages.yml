@@ -28,7 +28,7 @@ jobs:
         with:
           node-version-file: package.json
       - name: Merge localized builds and sharing previews
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: web-build-*
           merge-multiple: true
